@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LibreBooks - Tu Librería Online</title>
+</head>
+<body>
+  <nav>
+    <a href="#inicio">LibreBooks</a>
+    <h2>Navegación</h2>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#bestsellers">Bestsellers</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <p>TU PRÓXIMA HISTORIA TE ESPERA</p>
+      <h1>Un lugar para perderte entre libros.</h1>
+      <p>Descubre historias que merecen un lugar en tu estantería, desde clásicos inolvidables hasta nuevos favoritos.</p>
+      <a href="#catalogo">Ver Catálogo</a>
+      <img src="img/biblioteca.jpg" alt="Estanterías de una biblioteca">
+    </section>
+
+    <section>
+      <h2>Destacados</h2>
+      <article>
+        <img src="img/quijote.jpg" alt="Cubierta de El Quijote">
+        <h3>El Quijote</h3>
+        <p>Clásico español</p>
+      </article>
+      <article>
+        <img src="img/1984.jpg" alt="Cubierta de 1984">
+        <h3>1984</h3>
+        <p>Distopía moderna</p>
+      </article>
+      <article>
+        <img src="img/orgullo.jpg" alt="Cubierta de Orgullo y Prejuicio">
+        <h3>Orgullo y Prejuicio</h3>
+        <p>Romance clásico</p>
+      </article>
+      <article>
+        <img src="img/dune.jpg" alt="Cubierta de Dune">
+        <h3>Dune</h3>
+        <p>Ciencia Ficción</p>
+      </article>
+      <article>
+        <img src="img/neuromante.jpg" alt="Cubierta de Neuromante">
+        <h3>Neuromante</h3>
+        <p>Cyberpunk</p>
+      </article>
+      <article>
+        <img src="img/hobbit.jpg" alt="Cubierta de El Hobbit">
+        <h3>El Hobbit</h3>
+        <p>Fantasía épica</p>
+      </article>
+    </section>
+
+    <section id="catalogo">
+      <h2>Nuestro Catálogo</h2>
+      <article>
+        <img src="img/casa-espiritus.jpg" alt="Cubierta de La Casa de los Espíritus">
+        <h3>La Casa de los Espíritus</h3>
+        <p>Isabel Allende</p>
+        <p>Ficción, Realismo Mágico</p>
+      </article>
+      <article>
+        <img src="img/nombre-viento.jpg" alt="Cubierta de El Nombre del Viento">
+        <h3>El Nombre del Viento</h3>
+        <p>Patrick Rothfuss</p>
+        <p>Fantasía, Aventura</p>
+      </article>
+      <article>
+        <img src="img/dune.jpg" alt="Cubierta de Dune">
+        <h3>Dune</h3>
+        <p>Frank Herbert</p>
+        <p>Ciencia Ficción, Épica</p>
+      </article>
+      <article>
+        <img src="img/crimen-castigo.jpg" alt="Cubierta de Crimen y Castigo">
+        <h3>Crimen y Castigo</h3>
+        <p>Fiódor Dostoyevski</p>
+        <p>Clásico, Misterio</p>
+      </article>
+      <article>
+        <img src="img/hobbit.jpg" alt="Cubierta de El Hobbit">
+        <h3>El Hobbit</h3>
+        <p>J.R.R. Tolkien</p>
+        <p>Fantasía, Aventura</p>
+      </article>
+      <article>
+        <img src="img/neuromante.jpg" alt="Cubierta de Neuromante">
+        <h3>Neuromante</h3>
+        <p>William Gibson</p>
+        <p>Ciencia Ficción, Cyberpunk</p>
+      </article>
+      <article>
+        <img src="img/codigo-davinci.jpg" alt="Cubierta de El Código Da Vinci">
+        <h3>El Código Da Vinci</h3>
+        <p>Dan Brown</p>
+        <p>Thriller, Misterio</p>
+      </article>
+      <article>
+        <img src="img/1984.jpg" alt="Cubierta de 1984">
+        <h3>1984</h3>
+        <p>George Orwell</p>
+        <p>Clásico, Distopía</p>
+      </article>
+    </section>
+
+    <section id="bestsellers">
+      <h2>Bestsellers del Mes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Libro</th>
+            <th scope="col">Autor</th>
+            <th scope="col">Género</th>
+            <th scope="col">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>El Nombre del Viento</td><td>Patrick Rothfuss</td><td>Fantasía</td><td>Consultar</td></tr>
+          <tr><td>2</td><td>Dune</td><td>Frank Herbert</td><td>Ciencia Ficción</td><td>Consultar</td></tr>
+          <tr><td>3</td><td>El Hobbit</td><td>J.R.R. Tolkien</td><td>Fantasía</td><td>Consultar</td></tr>
+          <tr><td>4</td><td>1984</td><td>George Orwell</td><td>Clásico</td><td>Consultar</td></tr>
+          <tr><td>5</td><td>La Casa de los Espíritus</td><td>Isabel Allende</td><td>Ficción</td><td>Consultar</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Suscríbete a Nuestro Newsletter</h2>
+      <p>Recibe recomendaciones exclusivas y ofertas especiales</p>
+      <form>
+        <label for="correo">Tu correo electrónico</label>
+        <input type="email" id="correo" name="correo" required>
+        <button type="submit">Suscribirse</button>
+      </form>
+
+      <h2>Contacto Rápido</h2>
+      <p>+34 915 55 55 55</p>
+      <p>info@librebooks.es</p>
+      <p>Calle Principal, 123, Madrid</p>
+    </section>
+
+    <section>
+      <h2>Envío Rápido</h2>
+      <p>Entrega en 24-48 horas a toda España</p>
+      <h2>Pago Seguro</h2>
+      <p>Todas las transacciones están protegidas</p>
+      <h2>Atención 24/7</h2>
+      <p>Soporte al cliente disponible siempre</p>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <h2>LibreBooks</h2>
+    <p>Tu librería online de confianza con miles de títulos</p>
+    <h3>Navegación</h3>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#bestsellers">Bestsellers</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <h3>Información</h3>
+    <ul>
+      <li><a href="#">Sobre Nosotros</a></li>
+      <li><a href="#">Términos de Uso</a></li>
+      <li><a href="#">Política de Privacidad</a></li>
+      <li><a href="#">Devoluciones</a></li>
+    </ul>
+    <h3>Síguenos</h3>
+    <ul>
+      <li><a href="#">Facebook</a></li>
+      <li><a href="#">Twitter</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">YouTube</a></li>
+    </ul>
+    <p>&copy; 2024 LibreBooks. Todos los derechos reservados. | Sitio educativo de ejemplo con Bootstrap 6</p>
+  </footer>
+</body>
+</html>
